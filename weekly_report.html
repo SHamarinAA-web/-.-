@@ -1,0 +1,514 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Еженедельный отчет команды</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background: #f5f5f5;
+            color: #222;
+        }
+
+        .container {
+            background: white;
+            padding: 32px;
+            border-radius: 12px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        h1, h2, h3 {
+            color: #1f4e79;
+        }
+
+        .cards {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #eef5ff;
+            padding: 16px;
+            border-radius: 10px;
+            width: 220px;
+        }
+
+        .metric {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 12px;
+            margin-bottom: 24px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+        }
+
+        th {
+            background: #1f4e79;
+            color: white;
+        }
+
+        .risk {
+            background: #ffecec;
+            padding: 10px;
+            margin: 6px 0;
+            border-left: 4px solid #d9534f;
+        }
+
+        .recommendation {
+            background: #ecfff1;
+            padding: 12px;
+            margin: 10px 0;
+            border-left: 4px solid #3c9d5d;
+        }
+
+        .small {
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<h1>Еженедельный отчет команды</h1>
+
+<p>
+    Период отчета:
+    <strong>2026-06-06</strong>
+    —
+    <strong>2026-06-12</strong>
+</p>
+
+<p class="small">
+    Отчет автоматически сформирован на основе CSV, XLSX и SQL-данных.
+</p>
+
+<h2>1. Executive summary</h2>
+
+<ul>
+
+    <li>За последнюю неделю поступило 7 обращений, изменение к предыдущей неделе составило 40.0%.</li>
+
+    <li>Доля нарушений SLA составила 71.4%, среднее время решения — 19.7 часов.</li>
+
+    <li>В текущем спринте находится 7 задач, из них просрочено 0, заблокировано 1.</li>
+
+    <li>Количество задач без исполнителя: 0. Количество задач, связанных с обращениями: 6.</li>
+
+    <li>Обнаружена перегрузка участников команды: Анна.</li>
+
+    <li>Повторно открыто 3 обращений, что может указывать на недостаточное качество первичного решения.</li>
+
+    <li>Рост обращений требует проверки причин: возможны повторяющиеся дефекты, недостаточная документация или нехватка capacity на поддержку.</li>
+
+    <li>Основной фокус на следующую неделю — снижение SLA-нарушений, разбор заблокированных задач и перераспределение нагрузки.</li>
+
+</ul>
+
+<h2>2. Ключевые цифры недели</h2>
+
+<div class="cards">
+    <div class="card">
+        <div>Обращения</div>
+        <div class="metric">7</div>
+    </div>
+
+    <div class="card">
+        <div>Динамика</div>
+        <div class="metric">40.0%</div>
+    </div>
+
+    <div class="card">
+        <div>SLA нарушения</div>
+        <div class="metric">71.4%</div>
+    </div>
+
+    <div class="card">
+        <div>Среднее время решения</div>
+        <div class="metric">19.7 ч</div>
+    </div>
+
+    <div class="card">
+        <div>Средняя оценка</div>
+        <div class="metric">3.0</div>
+    </div>
+</div>
+
+<h2>3. Динамика обращений</h2>
+
+<p>
+    За текущую неделю:
+    <strong>7</strong>.
+    За предыдущую неделю:
+    <strong>5</strong>.
+    Изменение:
+    <strong>40.0%</strong>.
+</p>
+
+<h3>Топ-5 подразделений-инициаторов</h3>
+
+<table>
+    <tr>
+        <th>Подразделение</th>
+        <th>Количество обращений</th>
+    </tr>
+
+    
+    <tr>
+        <td>Комплаенс</td>
+        <td>2</td>
+    </tr>
+    
+    <tr>
+        <td>Казначейство</td>
+        <td>2</td>
+    </tr>
+    
+    <tr>
+        <td>Операционный блок</td>
+        <td>2</td>
+    </tr>
+    
+    <tr>
+        <td>Штаб</td>
+        <td>1</td>
+    </tr>
+    
+</table>
+
+<h3>Топ-5 типов обращений</h3>
+
+<table>
+    <tr>
+        <th>Тип обращения</th>
+        <th>Количество</th>
+    </tr>
+
+    
+    <tr>
+        <td>Инцидент</td>
+        <td>3</td>
+    </tr>
+    
+    <tr>
+        <td>Ошибка в данных</td>
+        <td>2</td>
+    </tr>
+    
+    <tr>
+        <td>Запрос на изменение</td>
+        <td>1</td>
+    </tr>
+    
+    <tr>
+        <td>Консультация</td>
+        <td>1</td>
+    </tr>
+    
+</table>
+
+<h2>4. SLA и качество сервиса</h2>
+
+<p>Доля нарушений SLA: <strong>71.4%</strong></p>
+<p>Среднее время решения: <strong>19.7 часов</strong></p>
+<p>Повторно открытые обращения: <strong>3</strong></p>
+<p>Средняя оценка внутренних клиентов: <strong>3.0</strong></p>
+
+<h3>Проблемные продуктовые области</h3>
+
+<table>
+    <tr>
+        <th>Продуктовая область</th>
+        <th>Количество SLA-нарушений</th>
+    </tr>
+
+    
+    <tr>
+        <td>Платежи</td>
+        <td>2</td>
+    </tr>
+    
+    <tr>
+        <td>Отчетность</td>
+        <td>2</td>
+    </tr>
+    
+    <tr>
+        <td>KYC</td>
+        <td>1</td>
+    </tr>
+    
+    <tr>
+        <td>Дашборды</td>
+        <td>0</td>
+    </tr>
+    
+</table>
+
+<h2>5. Задачи команды</h2>
+
+<div class="cards">
+    <div class="card">
+        <div>Задачи в спринте</div>
+        <div class="metric">7</div>
+    </div>
+
+    <div class="card">
+        <div>Просроченные</div>
+        <div class="metric">0</div>
+    </div>
+
+    <div class="card">
+        <div>Заблокированные</div>
+        <div class="metric">1</div>
+    </div>
+
+    <div class="card">
+        <div>Без исполнителя</div>
+        <div class="metric">0</div>
+    </div>
+
+    <div class="card">
+        <div>Связаны с обращениями</div>
+        <div class="metric">6</div>
+    </div>
+</div>
+
+<h3>Распределение задач по типам</h3>
+
+<table>
+    <tr>
+        <th>Тип задачи</th>
+        <th>Количество</th>
+    </tr>
+
+    
+    <tr>
+        <td>bug</td>
+        <td>2</td>
+    </tr>
+    
+    <tr>
+        <td>incident</td>
+        <td>2</td>
+    </tr>
+    
+    <tr>
+        <td>feature</td>
+        <td>1</td>
+    </tr>
+    
+    <tr>
+        <td>tech_debt</td>
+        <td>1</td>
+    </tr>
+    
+    <tr>
+        <td>docs</td>
+        <td>1</td>
+    </tr>
+    
+</table>
+
+<h2>6. Нагрузка команды</h2>
+
+<table>
+    <tr>
+        <th>Участник</th>
+        <th>Capacity</th>
+        <th>Часы задач</th>
+        <th>Загрузка</th>
+        <th>Задачи</th>
+        <th>Обращения</th>
+        <th>Skills</th>
+    </tr>
+
+    
+    <tr>
+        <td>Анна</td>
+        <td>32</td>
+        <td>36.0</td>
+        <td>112.5%</td>
+        <td>3</td>
+        <td>4</td>
+        <td>reporting, data_quality, kyc</td>
+    </tr>
+    
+    <tr>
+        <td>Дмитрий</td>
+        <td>32</td>
+        <td>18.0</td>
+        <td>56.2%</td>
+        <td>2</td>
+        <td>2</td>
+        <td>payments, backend, incident</td>
+    </tr>
+    
+    <tr>
+        <td>Мария</td>
+        <td>32</td>
+        <td>22.0</td>
+        <td>68.8%</td>
+        <td>2</td>
+        <td>1</td>
+        <td>analytics, dashboards, docs</td>
+    </tr>
+    
+</table>
+
+<h2>7. Продуктовые SQL-метрики</h2>
+
+<table>
+    <tr>
+        <th>Дата</th>
+        <th>Продуктовая область</th>
+        <th>Доступность</th>
+        <th>Инциденты</th>
+        <th>Бизнес-вес</th>
+        <th>Критичность</th>
+    </tr>
+
+    
+    <tr>
+        <td>2026-06-09</td>
+        <td>Отчетность</td>
+        <td>99.1%</td>
+        <td>2</td>
+        <td>8</td>
+        <td>7</td>
+    </tr>
+    
+    <tr>
+        <td>2026-06-10</td>
+        <td>Платежи</td>
+        <td>97.5%</td>
+        <td>5</td>
+        <td>10</td>
+        <td>10</td>
+    </tr>
+    
+    <tr>
+        <td>2026-06-11</td>
+        <td>KYC</td>
+        <td>98.4%</td>
+        <td>3</td>
+        <td>9</td>
+        <td>8</td>
+    </tr>
+    
+    <tr>
+        <td>2026-06-12</td>
+        <td>Дашборды</td>
+        <td>99.8%</td>
+        <td>1</td>
+        <td>5</td>
+        <td>4</td>
+    </tr>
+    
+</table>
+
+<h2>8. Проблемные зоны</h2>
+
+
+<div class="risk">
+    Рост количества обращений более чем на 20% к прошлой неделе.
+</div>
+
+<div class="risk">
+    Высокая доля нарушений SLA.
+</div>
+
+<div class="risk">
+    Есть повторно открытые обращения.
+</div>
+
+<div class="risk">
+    Есть заблокированные задачи, которые могут сорвать сроки.
+</div>
+
+<div class="risk">
+    Анна перегружен: загрузка 112.5%.
+</div>
+
+
+<h2>9. Причины роста обращений</h2>
+
+<ul>
+
+    <li>Основной вклад в обращения даёт тип: Инцидент.</li>
+
+    <li>Больше всего обращений поступает от подразделения: Комплаенс.</li>
+
+    <li>Часть роста может быть связана с накоплением сложных обращений, по которым уже есть SLA-нарушения.</li>
+
+    <li>Повторные открытия могут увеличивать общий объём обращений и нагрузку.</li>
+
+</ul>
+
+<h2>10. AI-анализ текстов обращений</h2>
+
+<ul>
+
+    <li>Отчетность / качество данных</li>
+
+    <li>Платежи</li>
+
+    <li>KYC / комплаенс</li>
+
+    <li>Дашборды</li>
+
+</ul>
+
+<h2>11. Рекомендации по перераспределению задач</h2>
+
+
+<div class="recommendation">
+    <h3>Передать часть задач от Анна к Дмитрий</h3>
+    <p><strong>Причина:</strong> Анна загружен на 112.5%, а Дмитрий загружен на 56.2%.</p>
+    <p><strong>Ожидаемый эффект:</strong> Снижение риска просрочки и нарушения SLA.</p>
+</div>
+
+<div class="recommendation">
+    <h3>Разобрать заблокированные задачи</h3>
+    <p><strong>Причина:</strong> Блокировки мешают закрытию задач текущего спринта.</p>
+    <p><strong>Ожидаемый эффект:</strong> Повышение предсказуемости выполнения спринта.</p>
+</div>
+
+<div class="recommendation">
+    <h3>Сфокусироваться на обращениях с высоким SLA-риском</h3>
+    <p><strong>Причина:</strong> Доля нарушений SLA выше комфортного уровня.</p>
+    <p><strong>Ожидаемый эффект:</strong> Улучшение качества сервиса для внутренних клиентов.</p>
+</div>
+
+<div class="recommendation">
+    <h3>Разобрать причины повторных открытий</h3>
+    <p><strong>Причина:</strong> Повторные открытия могут означать, что обращения закрываются некачественно.</p>
+    <p><strong>Ожидаемый эффект:</strong> Снижение повторной нагрузки на команду.</p>
+</div>
+
+
+<h2>12. Список критичных действий на следующую неделю</h2>
+
+<ol>
+    <li>Разобрать все обращения с нарушенным SLA.</li>
+    <li>Снять блокировки по задачам текущего спринта.</li>
+    <li>Перераспределить задачи с перегруженных участников.</li>
+    <li>Назначить владельцев на задачи без исполнителя.</li>
+    <li>Проверить повторно открытые обращения и причины некачественного закрытия.</li>
+</ol>
+
+</div>
+</body>
+</html>
